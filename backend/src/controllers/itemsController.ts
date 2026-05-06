@@ -50,7 +50,7 @@ export async function updateItem(req: Request, res: Response): Promise<void> {
     const updatedItem = await ShoppingItemModel.findByIdAndUpdate(
       id,
       { bought },
-      { new: true }
+      { returnDocument: 'after' }
     );
 
     if (!updatedItem) {
