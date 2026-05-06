@@ -52,7 +52,7 @@ Before running the project, make sure the following tools are installed:
 
 Clone the repository:
 
-    git clone <repository-url>
+    git clone https://github.com/CoarChan/shoppinglist
     cd shoppinglist
 
 ## Environment Variables
